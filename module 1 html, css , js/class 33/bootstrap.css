@@ -1,0 +1,32 @@
+.btn1 {
+    background-color: rgb(44, 44, 241);
+}
+
+.btn2 {
+    background-color: green;
+}
+
+.btn3 {
+    background-color: purple;
+}
+
+.btn {
+    padding: 16px 24px;
+    border-radius: 8px;
+    border: none;
+    color: white;
+}
+
+.parent {
+    border: 1px solid black;
+    height: 500px;
+    width: 500px;
+}
+
+.box {
+
+    height: 100px;
+    /* width: 100px; */
+    background-color: red;
+}
+
