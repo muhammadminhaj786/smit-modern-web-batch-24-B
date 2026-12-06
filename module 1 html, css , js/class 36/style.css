@@ -1,0 +1,28 @@
+.box {
+    background-color: red;
+    height: 200px;
+    width: 200px;
+}
+
+
+
+@keyframes moveRun {
+    from {
+        transform: translateX(0px);
+    }
+
+    to {
+        transform: translatey(-100px);
+    }
+}
+
+.box1 {
+    animation-name: moveRun;
+    animation-duration: 0.2s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    margin: 20px;
+    background-color: green;
+    height: 100px;
+    width: 100px;
+}
